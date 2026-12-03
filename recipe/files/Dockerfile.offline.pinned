@@ -1,6 +1,6 @@
 # GENERATED L-009 hermetic PHP build on Ubuntu's own packages (--network=none, SBOM+SLSA-attestation-producing).
 # Pinned ubuntu:24.04; vendored app source + the deb closure (Ubuntu's PHP 8.3, its extensions, Apache, runtime debs).
-FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289
+FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2
 ENV DEBIAN_FRONTEND=noninteractive APACHE_RUN_USER=www-data APACHE_RUN_GROUP=www-data PATH=/opt/drupal/vendor/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     set --; for f in /tmp/debs/*.deb; do [ -e "$f" ] && set -- "$@" "$f"; done; \
@@ -33,7 +33,7 @@ RUN chmod 0755 /usr/local/bin/apache2-foreground && \
 RUN for sapi in apache2 cli; do \
       PHP_INI_SCAN_DIR=/etc/php/8.3/$sapi/conf.d php -c /etc/php/8.3/$sapi/php.ini -r '$m = array_map("strtolower", array_merge(get_loaded_extensions(), get_loaded_extensions(true))); $x = array_diff(array_slice($argv, 1), $m); if ($x) { fwrite(STDERR, "missing PHP extensions: " . implode(", ", $x) . "\n"); exit(1); }' "gd" "dom" "simplexml" "xml" "mbstring" "curl" "zip" "zend opcache" "pdo_sqlite" "pdo_mysql" "pdo_pgsql" "tokenizer" "fileinfo" "filter" "session" "zlib" || { echo "for the $sapi configuration"; exit 1; }; \
     done
-ARG SOURCE_DATE_EPOCH=1795849550
+ARG SOURCE_DATE_EPOCH=1796190644
 RUN (getent passwd www-data >/dev/null 2>&1 || (groupadd -r www-data && useradd -r -g www-data -d /opt/drupal www-data)) && \
     mkdir -p /var/lib/drupal /opt/drupal/web/sites/default/files /var/run/apache2 /var/lock/apache2 /var/log/apache2 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -53,7 +53,7 @@ LABEL org.opencontainers.image.licenses="GPL-2.0-or-later"
 LABEL org.opencontainers.image.title="Drupal"
 LABEL org.opencontainers.image.description="Drupal, the open-source content management system, as a hardened single container: non-root, installed at its first start with no web installer exposed, on an embedded SQLite database out of the box or on your own MySQL, MariaDB or PostgreSQL."
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/drupal"
-LABEL org.opencontainers.image.version="11.4.14-CE-ubuntu24.04-r1"
+LABEL org.opencontainers.image.version="11.4.14-CE-ubuntu24.04-r2"
 LABEL org.opencontainers.image.revision="8e3faf842ef787b28a44a4d911c7a493a69ad515"
 LABEL readystack.upstream.source="https://github.com/drupal/recommended-project"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/drupal"
