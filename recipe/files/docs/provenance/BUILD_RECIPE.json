@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "drupal",
-  "image": "readystack/drupal:11.4.14-CE-ubuntu24.04-r2",
+  "image": "readystack/drupal:11.4.14-CE-ubuntu24.04-r3",
   "build_method": "source-rebuild-php",
   "source": {
     "repo": "https://github.com/drupal/recommended-project",
@@ -54,8 +54,8 @@
       }
     ],
     "commit": "8e3faf842ef787b28a44a4d911c7a493a69ad515",
-    "source_date_epoch": 1796190644,
-    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r2 was cut (2026-12-02T05:50:44Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch).",
+    "source_date_epoch": 1796335226,
+    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r3 was cut (2026-12-03T22:00:26Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch).",
     "commit_epoch": 1795624985,
     "source_date_epoch_basis": "release-cut"
   },

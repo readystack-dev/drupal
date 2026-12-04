@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:7d645302bc12482846f4f040a22379c143342e6e2b92de93b4f198b58f28db62
-config_digest=sha256:2243c375bf8112290c5f9f9a950bc463557d144d4991aa2e68168cda77a30147
-tag=readystack/drupal:11.4.14-CE-ubuntu24.04-r2
+image_manifest_digest=sha256:d9544f03a495959612e466d32e24c0f3fbf8512133f8bea4fdab2ff16d99327e
+config_digest=sha256:c1bb9dd1610d67c0089d6557c1e91e3f622478c3f45adc3a1a6c2179fbd723b0
+tag=readystack/drupal:11.4.14-CE-ubuntu24.04-r3
 probe_port=8080
 probe_path=/user/login
 probe_timeout=180
