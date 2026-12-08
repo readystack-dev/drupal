@@ -21,9 +21,9 @@
       "reason": "USN-9187-1: libssh-4 0.10.6-2ubuntu0.5 -> 0.10.6-2ubuntu0.6"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.7",
+      "min_version": "2.6.1-2ubuntu0.9",
       "package": "libexpat1",
-      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
+      "reason": "CVE-2026-141595, UBUNTU-CVE-2026-139881, UBUNTU-CVE-2026-141595, UBUNTU-CVE-2026-141596 \u2026: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
     },
     {
       "min_version": "3.0.13-0ubuntu3.18",
@@ -34,10 +34,20 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.3",
+      "package": "libicu74",
+      "reason": "UBUNTU-CVE-2025-5222, USN-9584-1: libicu74 74.2-1ubuntu3.2 -> 74.2-1ubuntu3.3"
+    },
+    {
+      "min_version": "16.16-0ubuntu0.24.04.1",
+      "package": "libpq5",
+      "reason": "CVE-2026-116307, CVE-2026-116309, CVE-2026-116315, CVE-2026-116325 \u2026: libpq5 16.15-0ubuntu0.24.04.1 -> 16.16-0ubuntu0.24.04.1"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1455,
+  "chain_id": 1504,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -115,9 +125,9 @@
     ],
     "ref": "11.4.14",
     "repo": "https://github.com/drupal/recommended-project",
-    "source_date_epoch": 1796335226,
+    "source_date_epoch": 1796768871,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r3 was cut (2026-12-03T22:00:26Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r4 was cut (2026-12-08T22:27:51Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch)."
   },
   "version": "11.4.14"
 }
