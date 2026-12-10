@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fdrupal-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/drupal) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/drupal)](https://hub.docker.com/r/readystack/drupal) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/drupal) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fdrupal-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/drupal) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/drupal)](https://hub.docker.com/r/readystack/drupal)
 
 # Drupal: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/drupal:11.4.14-CE-ubuntu24.04-r4`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/drupal:11.4.14-CE-ubuntu24.04-r5`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [11.4.14-CE-ubuntu24.04-r4](https://github.com/readystack-dev/drupal/releases/tag/11.4.14-CE-ubuntu24.04-r4)
-- Image: [`docker.io/readystack/drupal:11.4.14-CE-ubuntu24.04-r4`](https://hub.docker.com/r/readystack/drupal/tags), manifest digest `sha256:12d66c98fa02a14297a16fafc5e0f52a8f583f0abeaff4cfe9866c273f9ab724`
+- Release: [11.4.14-CE-ubuntu24.04-r5](https://github.com/readystack-dev/drupal/releases/tag/11.4.14-CE-ubuntu24.04-r5)
+- Image: [`docker.io/readystack/drupal:11.4.14-CE-ubuntu24.04-r5`](https://hub.docker.com/r/readystack/drupal/tags), manifest digest `sha256:90dabac4f28aeaf1d65408c26a02aea7c2d1e9bc1ed536ca42b76c4cf3396917`
 - Product page: https://readystack.dev/products/drupal
-- Source and build recipe: https://readystack.dev/products/drupal/recipe
-- Build trail: https://readystack.dev/products/drupal/trail/11.4.14-CE-ubuntu24.04-r4
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=drupal
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: A university needs department pages, event listings and staff pro
 
 From the upstream project's own description: https://github.com/drupal/drupal, https://www.drupal.org/about.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-08 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 143 packages with copyleft licences (GPL, LGPL, MPL), 138 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`www-data`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-08; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/drupal.
-
 Drupal is distributed under its upstream licence (GPL-2.0-or-later); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [11.4.14-CE-ubuntu24.04-r4 release](https://github.com/readystack-dev/drupal/releases/tag/11.4.14-CE-ubuntu24.04-r4): `ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r4.tar.gz` (196.0 MB), SHA-256 `3d8decd81f9f4677b18cf3c400e63afc9de569fbbf9cd09dca671ad31956afc9`.
+From the [11.4.14-CE-ubuntu24.04-r5 release](https://github.com/readystack-dev/drupal/releases/tag/11.4.14-CE-ubuntu24.04-r5): `ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r5.tar.gz` (196.3 MB), SHA-256 `1e05f2c6c03f32d7c23857fb67b8af5cc67efdf5f27d2cfc3d88fa671daa776c`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r4.rebuild.json.sigstore ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r4.rebuild.json
+  --bundle ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r5.rebuild.json.sigstore ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r5.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r4.tar.gz
-cd 11.4.14-CE-ubuntu24.04-r4
+tar -xpzf ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r5.tar.gz
+cd 11.4.14-CE-ubuntu24.04-r5
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r4.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-drupal-11.4.14-CE-ubuntu24.04-r5.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
