@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796882473,
-    "tree_hash": "sha256:30ca63e6c45ccdbf46d11016a18c43b9b1f6f9c1d6f6d498920d0e25f55eac15"
+    "source_date_epoch": 1796997744,
+    "tree_hash": "sha256:d3eaefc236b6e38b1d46cde359fa613453886b67d6b264798c076d70ff3fd22e"
   },
   "probe": {
     "http_path": "/user/login",
@@ -29,8 +29,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:b475126c21560f3efebd829c06801f14fdabe50c56a9553ed2762cb19a221929",
-    "image_manifest_digest": "sha256:8686860cfe6e597acd1d57f884dcbd8f90085f502a80e743ef6e63a3c3dfe422",
-    "name": "docker.io/readystack/drupal:11.4.14-CE-ubuntu24.04-r5"
+    "config_digest": "sha256:eac19bfd60305cf7c408c112d3c89064412dc0e357a34601b56db7ee23c2926a",
+    "image_manifest_digest": "sha256:cbe3e5b7bac41bc7c0c2d44f12ab1ff304b2fad8132de06e984e538847931f9f",
+    "name": "docker.io/readystack/drupal:11.4.14-CE-ubuntu24.04-r6"
   }
 }

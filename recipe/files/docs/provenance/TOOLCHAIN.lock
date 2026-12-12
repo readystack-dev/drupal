@@ -54,10 +54,30 @@
       "min_version": "1.17.6-1ubuntu4.11",
       "package": "libheif1",
       "reason": "UBUNTU-CVE-2026-142502: libheif1 1.17.6-1ubuntu4.10 -> 1.17.6-1ubuntu4.11"
+    },
+    {
+      "min_version": "2.4.58-1ubuntu8.21",
+      "package": "apache2",
+      "reason": "UBUNTU-CVE-2026-137827: apache2 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
+    },
+    {
+      "min_version": "2.4.58-1ubuntu8.21",
+      "package": "apache2-bin",
+      "reason": "UBUNTU-CVE-2026-137827: apache2-bin 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
+    },
+    {
+      "min_version": "2.4.58-1ubuntu8.21",
+      "package": "apache2-data",
+      "reason": "UBUNTU-CVE-2026-137827: apache2-data 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
+    },
+    {
+      "min_version": "2.4.58-1ubuntu8.21",
+      "package": "apache2-utils",
+      "reason": "UBUNTU-CVE-2026-137827: apache2-utils 2.4.58-1ubuntu8.20 -> 2.4.58-1ubuntu8.21"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1576,
+  "chain_id": 1591,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -135,9 +155,9 @@
     ],
     "ref": "11.4.14",
     "repo": "https://github.com/drupal/recommended-project",
-    "source_date_epoch": 1796882473,
+    "source_date_epoch": 1796997744,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r5 was cut (2026-12-10T06:01:13Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 11.4.14-CE-ubuntu24.04-r6 was cut (2026-12-11T14:02:24Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 8e3faf842ef7, dated 2026-11-25T16:43:05Z (source.commit_epoch)."
   },
   "version": "11.4.14"
 }
